@@ -1,0 +1,101 @@
+main > h1 {
+  font-size: 2em;
+  margin-block: 1rem;
+  text-transform: uppercase;
+  color: #ffa200;
+}
+
+main > p {
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 1rem;
+}
+
+main > form input {
+  width: 100%;
+  margin-block: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  outline: none;
+  color: #ffffff;
+}
+
+main > form input:focus {
+  border-color: #ffa200;
+}
+
+#security-questions-login {
+  max-width: fit-content;
+  margin: 0 auto;
+  margin-top: 5rem;
+  text-align: center;
+}
+
+#security-questions-login > h2 {
+  text-transform: uppercase;
+  color: #ffa200;
+  font-size: 1.2em;
+}
+
+#security-questions-login > p {
+  margin-bottom: 1.5rem;
+}
+
+#security-questions-login input {
+  width: 100%;
+  margin-block: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  outline: none;
+  color: #ffffff;
+}
+
+#security-questions-login input:focus {
+  border-color: #ffa200;
+}
+
+#security-questions-login button[type="submit"],
+main > form button[type="submit"] {
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  width: 100%;
+  border: none;
+  background: #ffa200;
+  color: #ffffff;
+}
+
+main > form > div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: fit-content;
+  margin-top: 1rem;
+  margin-left: auto;
+}
+
+main > form > div a {
+  color: #ffa200;
+}
+
+#error-message {
+  color: #ff5050;
+  margin-block: 0.5rem;
+  text-align: left;
+}
+
+.error,
+.success {
+  margin-block: 0.5rem;
+  text-align: left;
+}
+
+.error {
+  color: #ff5050;
+}
+
+.success {
+  color: #008000;
+}

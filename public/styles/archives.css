@@ -1,0 +1,9 @@
+main {
+  margin-top: 1rem;
+}
+
+main > h1 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: #ffa200;
+}

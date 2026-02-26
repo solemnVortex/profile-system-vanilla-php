@@ -1,0 +1,74 @@
+main > h1 {
+  font-size: 2em;
+  margin-block: 1rem;
+  text-transform: uppercase;
+  color: #ffa200;
+}
+
+main input[type="text"],
+main input[type="password"] {
+  width: 100%;
+  display: block;
+  margin-block: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  outline: none;
+  color: #ffffff;
+}
+
+main input[type="text"]:focus,
+main input[type="password"]:focus {
+  border-color: #ffa200;
+}
+
+main button[type="submit"] {
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 0.3rem;
+  background: #ffa200;
+  color: #ffffff;
+  margin-block: 1rem;
+}
+
+#settings-container {
+  max-width: 40rem;
+}
+
+#settings-container form > div a {
+  color: #ffa200;
+  display: inline-block;
+  margin-left: 1rem;
+}
+
+.settings-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-block: 1rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  max-width: fit-content;
+  padding: 0.5rem;
+}
+
+.settings-info svg {
+  fill: #ffa200;
+}
+
+.settings-info span {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+}
+
+.invalid {
+  border-color: #ff0000 !important;
+}
+
+.error {
+  color: #ff0000 !important;
+}
+
+.success {
+  color: #008000 !important;
+}

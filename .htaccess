@@ -1,0 +1,28 @@
+RewriteEngine On
+RewriteBase /profilesystemocd/
+RewriteRule ^index\\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /profilesystemocd/index.php [L]
+
+<FilesMatch "(^\.gitignore)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(^\.env)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "(^composer\.json|composer\.lock)$">
+    Require all denied
+</FilesMatch>
+
+RewriteRule ^src(/.*)?$ - [F,L]
+RewriteRule ^vendor(/.*)?$ - [F,L]
+RewriteRule ^Uploads(/.*)?$ - [F,L]
+
+# php_value upload_max_filesize 100M
+# php_value post_max_size 100M
+# php_value memory_limit 256M
+# php_value max_execution_time 300
+# php_value max_input_time 300

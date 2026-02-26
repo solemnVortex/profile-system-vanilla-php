@@ -1,0 +1,93 @@
+#no-data {
+  margin: 0 auto;
+  max-width: 30rem;
+  padding-top: 4rem;
+}
+
+#no-data h1 {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+  color: #ffa200;
+}
+
+#no-data p {
+  margin-bottom: 1rem;
+  color: #ffffff50;
+}
+
+#employees-container {
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  margin-top: 2rem;
+}
+
+.employee-card {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgb(0, 25, 56);
+  border: 1px solid #ffffff40;
+  border-radius: 0.3rem;
+  padding: 1rem;
+  cursor: pointer;
+}
+
+.employee-card svg {
+  width: 2rem;
+  height: 2rem;
+  fill: #ffa200;
+}
+
+.employee-card > div p:not(:first-child) {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+}
+
+.employee-card > div p.email {
+}
+
+.employee-card:hover {
+  box-shadow: 0 0 0.2rem #ffa200;
+  outline: 1px solid hsl(38, 100%, 70%);
+}
+
+#search-box {
+  margin-block: 2rem;
+}
+
+#search-box form {
+  display: flex;
+}
+
+#search-box input {
+  width: 100%;
+  max-width: 30rem;
+  padding: 0.5rem;
+  border-radius: 0.3rem 0 0 0.3rem;
+  border: none;
+}
+
+#search-box button {
+  padding: 0.5rem;
+  line-height: 0;
+  border-radius: 0 0.3rem 0.3rem 0;
+  border: none;
+  background: #001938;
+}
+
+#search-box a {
+  align-self: center;
+  margin-left: 1rem;
+  color: #ffa200;
+}
+
+#search-box button img {
+  pointer-events: none;
+}
+
+#search-box input:focus,
+#search-box button:focus {
+  outline: 2px solid #ffa200;
+}

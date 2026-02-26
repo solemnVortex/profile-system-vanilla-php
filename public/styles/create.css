@@ -1,0 +1,205 @@
+::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+main {
+  margin-bottom: 1rem;
+}
+
+main form fieldset {
+  background: #001938;
+  color: #ffffff;
+  padding: 1rem;
+  border-radius: 0.3rem;
+  border: 1px solid #ffffff40;
+  margin-bottom: 2rem;
+}
+
+main form fieldset legend {
+  font-size: 1rem;
+  font-weight: bold;
+  padding-inline: 1rem;
+  text-transform: uppercase;
+}
+
+main input {
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  background: none;
+  color: inherit;
+  padding: 0.5rem 0.5rem 0.1rem 0.5rem;
+  border-radius: 0.3rem 0.3rem 0 0;
+  accent-color: #ffa200;
+  color-scheme: dark;
+}
+
+main input:not([type="radio"]) {
+  width: 100%;
+}
+
+main input:focus {
+  outline: none;
+  background-color: hsl(213, 100%, 20%);
+}
+
+main input[type="radio"]:focus + label {
+  color: hsl(213, 100%, 50%);
+}
+
+main input[type="radio"] + label {
+  margin-right: 1rem;
+}
+
+main input:not(:placeholder-shown) {
+  border-bottom-color: #ffa200;
+}
+
+main input[type="date"] {
+  color: #ffa200;
+  border-bottom-color: rgba(255, 255, 255, 0.5);
+}
+
+label:has(+ input[type="date"]) {
+  color: hsl(213, 100%, 70%);
+}
+
+.input-flex {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: end;
+}
+
+.input-flex > * {
+  flex: 1;
+}
+
+.page-title {
+  margin-block: 2rem;
+  font-size: 2rem;
+  text-transform: uppercase;
+}
+
+.fieldset-section-title {
+  text-transform: uppercase;
+  color: #ffa200;
+  background: linear-gradient(
+    to right,
+    hsl(213, 100%, 15%) 20%,
+    rgba(0, 0, 0, 0) 80%
+  );
+  margin-block: 2rem 0.5rem;
+  padding: 0.2rem;
+}
+
+#children,
+.schol-hon,
+#other-scholarship-honors-container {
+  margin-top: 2rem;
+  border-left: 2px solid rgba(255, 255, 255, 0.5);
+  padding: 1rem;
+}
+
+.add-btn {
+  color: inherit;
+  background: none;
+  border: 1px solid #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.3rem;
+  margin-top: 1rem;
+}
+
+.add-btn:focus {
+  outline: 2px solid #ffa200;
+}
+
+.disown,
+.remove-scholarship,
+.remove-eligibility,
+.remove-work-experience,
+.remove-learning-training,
+.remove-other-studies {
+  background: none;
+  border: none;
+  flex: 0;
+}
+
+.remove-eligibility,
+.remove-work-experience,
+.remove-learning-training,
+.remove-other-studies {
+  display: block;
+  margin-left: auto;
+}
+
+main button svg {
+  fill: #ffa200;
+}
+
+.subsection {
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#eligibilities > div,
+#work-experience-container > div,
+#learning-training-container > div,
+#other-studies-container > div {
+  background: hsl(213, 80%, 13%);
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  border-top: 1px solid #ffa20050;
+}
+
+.gov-serv-label {
+  margin-bottom: 0.5rem;
+  color: hsl(213, 100%, 70%);
+}
+
+button[type="submit"] {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #ffa200;
+  color: #ffffff;
+  border-radius: 0.3rem;
+  display: block;
+  margin-left: auto;
+}
+
+.profile-image-container label {
+  white-space: nowrap;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: hsl(213, 100%, 70%);
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+  background: hsl(213, 100%, 13%);
+}
+
+.profile-image-container label svg {
+  fill: #ffa200;
+}
+
+.profile-image-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.profile-image-container input {
+  display: none;
+}
+
+.creation-status {
+  margin-block: 1rem;
+  padding: 0.3rem 1rem;
+  border-radius: 0.3rem;
+}
+
+.creation-status.success {
+  background: #008000;
+}
